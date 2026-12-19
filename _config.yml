@@ -5,7 +5,7 @@ description:
 url:
 baseurl:
 author: 
-    twitter: '' # twitter user name here
+  twitter: '' # twitter user name here
 license: 'all rights reserved.'
 lang: en
 
@@ -25,10 +25,14 @@ defaults:
 # Third-party services
 # just leave empty to disable it
 google_analytics:
-disqus_shortname:
+giscus: # leave repo empty to disable comments
+  repo:        # e.g. "username/repo"
+  repo_id:
+  category:
+  category_id:
 twitter:
-    username:
-    card: summary
+  username:
+  card: summary
 
 # Includes an icon in the 'ABOUT' page for each username you enter
 footer-links:
@@ -63,12 +67,12 @@ feed:
   posts_limit: 50
 
 plugins:
-    - jekyll-sitemap
-    - jekyll-feed
-    - jekyll-seo-tag
-    - jekyll-archives
-#    - jekyll-redirect-from
-    - jekyll_picture_tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-archives
+#  - jekyll-redirect-from
+  - jekyll_picture_tag
 
 kramdown:
   math_engine: katex
