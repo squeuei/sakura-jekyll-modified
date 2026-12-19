@@ -9,6 +9,9 @@ Jekyll theme for my blog forked from [sakura-jekyll](https://github.com/oxalorg/
 - Adjust `margin` in nested list.
 - Remove unnecessary whitespace.
 - Correct links when site.baseurl is set.
+- Syntax highlighting
+- Rendering mathematical notation with MathML
+
 
 Sites based on this theme can be built automatically with github actions. Refer to [this link](https://jekyllrb.com/docs/continuous-integration/github-actions/#setting-up-the-action).
 

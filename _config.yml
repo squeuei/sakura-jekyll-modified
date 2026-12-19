@@ -1,5 +1,4 @@
 permalink: '/blog/:year/:month/:day/:title'
-sakura-jekyll-version: 0.9.1
 # Information required for feed
 title: Sakura Jekyll (modified) # Change this to your site name.
 description:
@@ -70,3 +69,8 @@ plugins:
     - jekyll-archives
 #    - jekyll-redirect-from
     - jekyll_picture_tag
+
+kramdown:
+  math_engine: katex
+  math_engine_opts:
+    output: mathml

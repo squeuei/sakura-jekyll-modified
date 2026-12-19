@@ -15,10 +15,8 @@ Write stuff here like:
 To edit, add, delete icons below. Change _config.yml file in your repository:
 
 ```
-https://github.com/<YOUR-USERNAME-HERE>/<YOUR-USERNAME-HERE>.github.io/tree/master/_config.yaml
+https://github.com/<YOUR-USERNAME-HERE>/<YOUR-USERNAME-HERE>.github.io/tree/main/_config.yml
 ```
-
-<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/svg-icons.css">
 
 <footer class="profile-icon-wrapper">
     <nav class="profile-icons">

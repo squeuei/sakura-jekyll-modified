@@ -19,16 +19,14 @@ title: "Blog All Posts"
         <ul>
         {% endif %}
     {% endif %}
-    <li style="padding-bottom:7px;">
-        <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a><small><em><span class="sakura-blossom inline-block left-margin"> {{ post.date | date: '%F' }}</span></em></small>
+    <li class="list-item">
+        <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a><small><em><span class="inline-block left-margin"> {{ post.date | date: '%F' }}</span></em></small>
     </li>
     {% if forloop.last %}
         </ul>
     {% endif %}
 {% endfor %}
 {% if site.footer-links.rss %}
-<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/svg-icons.css">
-
 <footer class="profile-icon-wrapper">
     <nav class="profile-icons">
 <a href="{{ site.baseurl }}/feed.xml" title="Atom"><i class="svg-icon rss"></i></a>
