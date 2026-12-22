@@ -1,8 +1,8 @@
 ---
 layout: default
 ---
-{% if post %}
 {% assign post = site.posts.first %}
+{% if post %}
 <article id="post" lang="{{ post.lang | default: site.lang }}">
     <header>
         <h1><a class="no-border" href="{{ site.baseurl }}{{ post.url }}">{{ post.title | escape }}</a></h1>
