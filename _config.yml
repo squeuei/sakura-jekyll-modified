@@ -2,15 +2,17 @@ permalink: '/blog/:year/:month/:day/:title'
 # Information required for feed
 title: Sakura Jekyll (modified) # Change this to your site name.
 description:
-url:
+url: 'https://squeuei.github.io' # Change this to your site URL.
 baseurl:
 author: 
+  name: 'sakura'
   twitter: '' # twitter user name here
 license: 'all rights reserved.'
 lang: en
+exclude: [README.md, LICENSE.txt]
 
 date_format: '%FT%T%:z'
-timezone:
+timezone: 'UTC'
 
 defaults:
   -
@@ -30,9 +32,9 @@ giscus: # leave repo empty to disable comments
   repo_id:
   category:
   category_id:
-twitter:
-  username:
-  card: summary
+#twitter:
+#  username:
+#  card: summary
 
 # Includes an icon in the 'ABOUT' page for each username you enter
 footer-links:

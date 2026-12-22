@@ -2,6 +2,7 @@
 layout: page
 title: About
 permalink: /about/
+icons: true
 ---
 
 This is your about page.
@@ -19,7 +20,7 @@ https://github.com/<YOUR-USERNAME-HERE>/<YOUR-USERNAME-HERE>.github.io/tree/main
 ```
 
 <footer class="profile-icon-wrapper">
-    <nav class="profile-icons">
+    <nav class="profile-icons" aria-label="Social links">
         {% include svg-icons.html %}
     </nav>
 </footer>
