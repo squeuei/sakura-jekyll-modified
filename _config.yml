@@ -2,7 +2,7 @@ permalink: '/blog/:year/:month/:day/:title'
 # Information required for feed
 title: Sakura Jekyll (modified) # Change this to your site name.
 description:
-url: 'https://squeuei.github.io' # Change this to your site URL.
+url: '' # Change this to your site URL.
 baseurl:
 author: 
   name: 'sakura'
